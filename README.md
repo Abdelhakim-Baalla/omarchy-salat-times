@@ -1,3 +1,7 @@
+## Accéder au projet
+
+[Fiche du plugin](https://plugins.omarchy.org/plugin.html?id=abdelhakim.salat) · [Aperçu du bureau en arabe](https://github.com/Abdelhakim-Baalla/omarchy-salat-times/blob/main/preview-ar.png)
+
 <img src="icon.svg" width="64" height="64" alt="Salat Times mosque-arch icon">
 
 # Salat Times — prayer times for Omarchy
